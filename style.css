@@ -1,0 +1,7 @@
+@font-face {
+    font-family:space;
+    src: url(assets/fonts/Space_Grotesk/SpaceGrotesk-VariableFont_wght.ttf);
+}
+html, body {
+  overflow-x: hidden;
+}
